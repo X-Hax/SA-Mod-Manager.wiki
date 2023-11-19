@@ -24,3 +24,5 @@ SADX has multiple PC versions and only the 2004 version is modded (and always wi
 - If you're still having issues, check if your game start without mods and codes (you can use the Profile feature in the Manager Config tab to save your mods list.) 
 - If after all the steps above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
 
+### "AppLauncher shows "Unable to detect SADX Mod Loader"
+- You have an outdated version of AppLauncher, go to your SADX Folder and delete AppLauncher (the exe and the folder) then open SAModManager and click on "Game Config" -> "Input" and click on "Get AppLauncher". It will download the latest version.
