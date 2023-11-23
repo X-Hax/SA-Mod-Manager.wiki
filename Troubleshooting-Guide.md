@@ -20,7 +20,8 @@ SADX has multiple PC versions and only the 2004 version is modded (and always wi
 
 ### "The game crashes when I click on Save And Play"
 
-- Go to "Manager Config" tab then click on "Uninstall Mod Loader" and re click on "Install Mod Loader" after. This will re download and install the latest version, this is usually enough to fix most common crashes. 
+- Make sure both your Manager and Loader are up to date
+- Go to "Manager Config" tab then re set the Game Path, this will force a quick reinstallation of the Loader, this is usually enough to fix common crashes.
 - If you're still having issues, check if your game start without mods and codes (you can use the Profile feature in the Manager Config tab to save your mods list.)
 - Additionally, check your Graphics settings, if you are trying to run at higher resolution than your native one, it won't work in fullscreen mode. 
 - If after all the steps above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
