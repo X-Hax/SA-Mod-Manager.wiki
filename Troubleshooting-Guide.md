@@ -28,3 +28,7 @@ SADX has multiple PC versions and only the 2004 version is modded (and always wi
 
 ### "AppLauncher shows "Unable to detect SADX Mod Loader"
 - You have an outdated version of AppLauncher, go to your SADX Folder and delete AppLauncher (the exe and the folder) then open SAModManager and click on "Game Config" -> "Input" and click on "Get AppLauncher". It will download the latest version.
+
+### No Music / Voices / SFX
+- Check in "Game Config" -> "Sound" if you have "Use BASS For Music" checked, if you don't, check it and try.
+- If it still doesn't work, go in "Manager Config" and re set the game location, this will reinstall the dependencies, including BASS.
