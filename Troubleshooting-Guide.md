@@ -24,6 +24,7 @@ SADX has multiple PC versions and only the 2004 version is modded (and always wi
 - Go to "Manager Config" tab then re set the Game Path, this will force a quick reinstallation of the Loader, this is usually enough to fix common crashes.
 - If you're still having issues, check if your game start without mods and codes (you can use the Profile feature in the Manager Config tab to save your mods list.)
 - Additionally, check your Graphics settings, if you are trying to run at higher resolution than your native one, it won't work in fullscreen mode. 
+- Try with and without Borderless Fullscreen
 - If after all the steps above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
 
 ### "AppLauncher shows "Unable to detect SADX Mod Loader"
