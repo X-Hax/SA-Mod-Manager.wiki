@@ -12,7 +12,7 @@ SA Mod Manager does support multi languages for most of its UI, this means it ca
 - [Updating translations](#updating-translations)
 
 ## How does the localisation system work
-The language system is built using XAML files which contain all the strings needed. The files can be found in the `SA-Mod-Manager/Languages` folder named with the first two letters of the ISO 639-1 code for the language followed by a dash (-) and then the first two letters of the ISO 3166-1 code for the region ending with the file extension of ".xaml". Ie Example: **"en-ES.xaml"** and **"es-ES.xaml"**, both are Spanish language, but not the same region. If you aren't sure about your language region, Google is your friend.
+The language system is built using XAML files which contain all the strings needed. When you download the repo, you can find the files in `SA-Mod-Manager/Languages` named with the first two letters of the ISO 639-1 code for the language followed by a dash (-) and then the first two letters of the ISO 3166-1 code for the region ending with the file extension of ".xaml". Example: **"en-ES.xaml"** and **"es-ES.xaml"**, both are Spanish language, but not the same region. If you aren't sure about your language region, Google is your friend.
 
 _Note: SA Mod Manager works in a way so if a string isn't translated, it will show the English version instead, so there is no risk of empty text or error._
 
