@@ -16,7 +16,7 @@ Note that if you had the previous Mod Manager before, you can directly update fr
 
 ![image](https://github.com/X-Hax/SA-Mod-Manager/assets/50106301/dbaf00f8-14ae-445b-b7c3-573690ad41d0)
 
-SADX has multiple PC versions and only the 2004 version is modded (and always will). You can download and install [SADX Mod Installer](https://sadxmodinstaller.unreliable.network/) to convert your game to 2004, note that this will also install the old Mod Manager (for now), you can update to the new one from it directly.
+SADX has multiple PC versions and only the 2004 version is modded (and always will). You can download and install [SADX Mod Installer](https://sadxmodinstaller.unreliable.network/) to convert your game to 2004, it will install the new Manager automatically.
 
 ### "How do I get this to work on the Steam Deck?
 You can follow [the guide here.](https://gamebanana.com/tuts/16934)
