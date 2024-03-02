@@ -37,9 +37,9 @@ You can follow [the guide here.](https://gamebanana.com/tuts/16934)
 - If it still doesn't work, go in "Manager Config" and re set the game location, this will reinstall the dependencies, including BASS.
 
 ### The Game is slow or randomly crash
-- Make sure both your Manager and Loader are up to date
-- Go to "Manager Config" tab then click on "Uninstall Loader" then "Install Loader"
+- Make sure both your Manager and Loader are up to date.
+- Go to **"Manager Config"** tab then click on **"Uninstall Loader"** then **"Install Loader"**.
 - Check your Graphics settings, make sure **Borderless Fullscreen** is enabled, a common issue with Windows is the game not focusing properly, creating some lags or crashes, the borderless options fixes that. 
-- Check if this isn't one of your mod.
+- Check if your game runs fine without mods.
 
 If after reading everything above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
