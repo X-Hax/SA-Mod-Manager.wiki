@@ -28,7 +28,6 @@ You can follow [the guide here.](https://gamebanana.com/tuts/16934)
 - If you're still having issues, check if your game start without mods and codes (you can use the Profile feature in the Manager Config tab to save your mods list.)
 - Additionally, check your Graphics settings, if you are trying to run at higher resolution than your native one, it won't work in fullscreen mode. 
 - Try with and without Borderless Fullscreen
-- If after all the steps above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
 
 ### "AppLauncher shows "Unable to detect SADX Mod Loader"
 - You have an outdated version of AppLauncher, go to your SADX Folder and delete AppLauncher (the exe and the folder) then open SAModManager and click on "Game Config" -> "Input" and click on "Get AppLauncher". It will download the latest version.
@@ -36,3 +35,11 @@ You can follow [the guide here.](https://gamebanana.com/tuts/16934)
 ### No Music / Voices / SFX
 - Check in "Game Config" -> "Sound" if you have "Use BASS For Music" checked, if you don't, check it and try.
 - If it still doesn't work, go in "Manager Config" and re set the game location, this will reinstall the dependencies, including BASS.
+
+### The Game is slow or randomly crash
+- Make sure both your Manager and Loader are up to date
+- Go to "Manager Config" tab then click on "Uninstall Loader" then "Install Loader"
+- Check your Graphics setting, make sure **Borderless Fullscreen** is enabled, a common issue with Windows is the game not focusing properly, creating some lag or crash, the borderless option fixes that. 
+- If you still experiment issues, check if this isn't one of your mod.
+
+If after reading everything above you're still experimenting issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
