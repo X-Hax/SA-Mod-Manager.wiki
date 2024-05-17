@@ -18,7 +18,7 @@ Note that if you had the previous Mod Manager before, you can directly update fr
 
 SADX has multiple PC versions and only the 2004 version is modded (and always will). You can download and install [SADX Mod Installer](https://sadxmodinstaller.unreliable.network/) to convert your game to 2004, it will install the new Manager automatically.
 
-### "How do I get this to work on the Steam Deck / Linux?
+### "How do I get this to work on Steam Deck / Linux?
 You can follow [the guide here.](https://gamebanana.com/tuts/16934) Please note that if you plan to use it for both Adventure games, you will have to mess with Proton Prefixes, there is a pinned guide that explains how that works in the sa2-modding channel on the x-hax Discord server.
 
 ### "The game crashes when I click on Save And Play"
