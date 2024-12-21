@@ -18,7 +18,7 @@ _Note: SA Mod Manager works in a way so if a string isn't translated, it will sh
 
 ## Creating a new translation
 Requirement:
-- Download and Install [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) (you can pick net 7.0 runtime during the installation.)
+- Download and Install [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) (you can pick net 8.0 runtime during the installation.)
 - a GitHub Account so you can fork this repo and download it to make your own modification before submitting them.
 
 Once you have made your fork and downloaded it, you will need to create a new language file. In order to do this, you can look for the Languages folder in the SA-Mod-Manager folder and then simply copy "en-EN.xaml" and rename it to match the language you are adding, you can repeat this step in each sub folder.
