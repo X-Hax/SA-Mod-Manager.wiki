@@ -37,10 +37,10 @@ Please note that if you plan to use the Manager for both Adventure games, it is 
 - Check in "Game Config" -> "Sound" if you have "Use BASS For Music" checked, if you don't, check it and try.
 - If it still doesn't work, go in "Manager Config" and re set the game location, this will reinstall the dependencies, including BASS.
 
-### The Game is slow or randomly crash
+### The Game crashes on startup
 - Make sure both your Manager and Loader are up to date.
+- Make sure that you have [Visual C++ Redistributable Runtimes (32 Bits)](https://aka.ms/vs/17/release/vc_redist.x86.exe) installed, even if you already had it, it's good to do a fresh reinstall.
 - Go to **"Manager Config"** tab then click on **"Uninstall Loader"** then **"Install Loader"**.
-- Check your Graphics settings, make sure **Borderless Fullscreen** is enabled, a common issue with Windows is the game not focusing properly, creating some lags or crashes, the borderless options fixes that. 
 - Check if your game runs fine without mods.
 
 If after reading everything above you're still experiencing issues, you can open [an issue here](https://github.com/X-Hax/SA-Mod-Manager/issues/new/choose) or on the [X-Hax Discord Server](https://discord.gg/gqJCF47) through the Troubleshooting section.
