@@ -25,7 +25,6 @@ Please note that if you plan to use the Manager for both Adventure games, it is 
 ### "The game crashes when I click on Save And Play"
 
 - Make sure both your Manager and Loader are up to date
-- Make sure both your Manager and Loader are up to date.
 - Make sure that you have [Visual C++ Redistributable Runtimes (32 Bits)](https://aka.ms/vs/17/release/vc_redist.x86.exe) installed, even if you already had it, it's good to do a fresh reinstall.
 - If you're still having issues, check if your game start without mods and codes (you can use the Profile feature in the Manager Config tab to save your mods list.)
 
